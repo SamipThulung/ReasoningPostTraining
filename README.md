@@ -11,7 +11,7 @@ The progression of this repo will be as such.
 ## Dataset and domain terminologies. 
 
 Basic domain information lookup section before starting the training sft. 
-
+```text
 1. UE(User Equipment) = Mobile device connected to the network. Example cellphone
 2. gNodeB (Next Generation Node B = A 5G tower managing one or more radio cell.
 3. PCI (Physical Cell Identity) = Physical-layer identifier. Distinguish cells locally.
@@ -26,17 +26,18 @@ Basic domain information lookup section before starting the training sft.
 12. Beamwidth = Angular width of an antenna's main radiation beam.
 13. Coverage Overshooting = A cell extending its coverage beyond its intended service area.
 14. RCA (Root Cause Analysis) = Identifying the underlying cause of network performance degradation. 
-
+```
 ## Causes
-C1 = Excessive antenna downtilt
-C2 = Coverage overshooting
-C3 = Better neighboring cell
-C4 = Overlapping co-frequency coverage
-C5 = Frequent handovers
-C6 = PCI modulo-30 interference
-C7 = Excessive vehicle speed
-C8 = Insufficient resource allocation
-
+```text
+C1 = Excessive antenna downtilt. 
+C2 = Coverage overshooting. 
+C3 = Better neighboring cell. 
+C4 = Overlapping co-frequency coverage. 
+C5 = Frequent handovers. 
+C6 = PCI modulo-30 interference. 
+C7 = Excessive vehicle speed. 
+C8 = Insufficient resource allocation. 
+```
 1. Question length distribution
 <p align="center">
 	<img src="assets/questD.png" width="40%">
