@@ -1,0 +1,32 @@
+{
+  "dataset_id": "netop/TeleLogs",
+  "revision": "05c6eb6ead151ff90ee3746c2bbc87a83ce3c471",
+  "splits": {
+    "test": {
+      "num_records": 864,
+      "features": {
+        "question": {
+          "dtype": "string",
+          "_type": "Value"
+        },
+        "answer": {
+          "dtype": "string",
+          "_type": "Value"
+        }
+      }
+    },
+    "train": {
+      "num_records": 2400,
+      "features": {
+        "question": {
+          "dtype": "string",
+          "_type": "Value"
+        },
+        "answer": {
+          "dtype": "string",
+          "_type": "Value"
+        }
+      }
+    }
+  }
+}
