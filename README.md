@@ -51,6 +51,7 @@ Time series:
 	<img src="assets/timeseries.png" width="60%">
 </p>
 
+## Example
 ```cmd
 QUESTION
 ================================================================================
