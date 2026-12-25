@@ -12,22 +12,22 @@ The progression of this repo will be as such.
 
 Basic domain information lookup section before starting the training sft. 
 
-UE(User Equipment) = Mobile device connected to the network. Example cellphone
-gNodeB (Next Generation Node B = A 5G tower managing one or more radio cell.  
-PCI (Physical Cell Identity) = Physical-layer identifier. Distinguish cells locally. 
-PCell( Primary Cell) = The primary serving cell of a UE.
-Handover = Transfer of an active connection between cells.
-RSRP (Reference Signal Received Power) = Measures received reference signal strength in dBm. Higher values generally indicate stronger signals.
-SINR (Signal-to-Interference-plus-Noise Ratio) = Measures signal quality relative to interference and noise. Higher values generally indicate better radio conditions.
-DL Throughput (Downlink Throughput) = Rate of data transfer from the base station to the UE, measured in Mbps.
-RB (Resource Block) = A unit of radio resources allocated for data transmission. 
-Azimuth = Horizontal orientation of an antenna. 
-Downtilt = Downward inclination of an antenna's radiation pattern. 
-Beamwidth = Angular width of an antenna's main radiation beam. 
-Coverage Overshooting = A cell extending its coverage beyond its intended service area. 
-RCA (Root Cause Analysis) = Identifying the underlying cause of network performance degradation. 
+1. UE(User Equipment) = Mobile device connected to the network. Example cellphone
+2. gNodeB (Next Generation Node B = A 5G tower managing one or more radio cell.
+3. PCI (Physical Cell Identity) = Physical-layer identifier. Distinguish cells locally.
+4. PCell( Primary Cell) = The primary serving cell of a UE.
+5. Handover = Transfer of an active connection between cells.
+6. RSRP (Reference Signal Received Power) = Measures received reference signal strength in dBm. Higher values generally indicate stronger signals.
+7. SINR (Signal-to-Interference-plus-Noise Ratio) = Measures signal quality relative to interference and noise. Higher values generally indicate better radio conditions.
+8. DL Throughput (Downlink Throughput) = Rate of data transfer from the base station to the UE, measured in Mbps.
+9. RB (Resource Block) = A unit of radio resources allocated for data transmission.
+10. Azimuth = Horizontal orientation of an antenna.
+11. Downtilt = Downward inclination of an antenna's radiation pattern.
+12. Beamwidth = Angular width of an antenna's main radiation beam.
+13. Coverage Overshooting = A cell extending its coverage beyond its intended service area.
+14. RCA (Root Cause Analysis) = Identifying the underlying cause of network performance degradation. 
 
-## causes. 
+## Causes
 C1 = Excessive antenna downtilt
 C2 = Coverage overshooting
 C3 = Better neighboring cell
