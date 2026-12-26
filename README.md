@@ -110,6 +110,29 @@ ANSWER
 C2
 ```
 
+### Baseline Failure Analysis
+
+The original Qwen3-1.7B model exhibited single-class
+prediction collapse, selecting C8 for all 240
+validation incidents.
+
+A qualitative evidence-grounding analysis was
+conducted on eight incidents, one from each
+ground-truth category.
+
+For all seven incorrectly diagnosed incidents,
+the model claimed insufficient scheduled resource
+blocks despite no measured RB count falling below
+the threshold of 160.
+
+For the correctly classified C8 incident, the mean
+RB count during low-throughput measurements was
+102.61, supporting the diagnosis.
+
+These observations motivate the introduction of
+deterministic diagnostic tools to improve numerical
+grounding and evidence-based root cause analysis.
+
 ## APPENDIX
 
 ```cmd

@@ -1,0 +1,14 @@
+{
+    "model": "Qwen/Qwen3-1.7B",
+    "dataset": "netop/TeleLogs",
+    "dataset_revision": "05c6eb6ead151ff90ee3746c2bbc87a83ce3c471",
+    "split": "validation",
+    "validation_size": 0.1,
+    "seed": 42,
+    "batch_size": 4,
+    "max_new_tokens": 512,
+    "do_sample": false,
+    "enable_thinking": false,
+    "format_weight": 0.1,
+    "system_prompt": "\n            You are an expert in 5G wireless network optimization.\n            \n            Identify the most likely root cause using the provided\n            drive-test data and engineering parameters.\n            \n            Rules:\n            - Select exactly one cause from C1 to C8.\n            - Provide at most 3 concise sentences of reasoning.\n            - Do not repeat the input data.\n            - Do not analyze every possible cause individually.\n            - End with exactly \\boxed{Cx}, replacing Cx with\n              the selected cause.\n            - Do not write anything after the boxed answer.\n            "
+}

@@ -58,3 +58,14 @@ def compute_advantages(rewards, eps=1e-8):
     advantages = (rewards - mean) / (std + eps)
 
     return advantages
+
+def extract_diagnostic_answer(response):
+
+    pattern = r"\\boxed\{(C[1-8])\}"
+
+    matches = re.findall(pattern, response)
+
+    if len(matches) != 1:
+        return None
+
+    return matches[0]

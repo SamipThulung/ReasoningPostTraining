@@ -1,0 +1,620 @@
+ground_truth,predicted_answer,response,diagnostic_correct,strict_correct,format_valid,reward,completion_length,truncated
+C5,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows that the average scheduled RBs are below 160 in several measurements, which directly impacts the user plane throughput. The other causes are less likely based on the provided data and engineering parameters. 
+
+\boxed{C8}",0,0,1,0.1,73,0
+C1,C8,"The throughput drops below 600Mbps in certain road sections, likely due to a reduction in the number of available resource blocks (RBs) on the PCell. The average scheduled RBs are below 160, which directly impacts the throughput. 
+
+\boxed{C8}",0,0,1,0.1,61,0
+C3,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. 
+
+The data shows a drop in throughput, and the average scheduled RBs are consistently below 160, indicating insufficient resource allocation. This is the most plausible explanation for the observed throughput degradation.
+
+\boxed{C8}",0,0,1,0.1,70,0
+C3,C8,"The throughput drops below 600Mbps in certain road sections, likely due to a reduction in the number of available resource blocks (RBs) allocated to the PCell. The average scheduled RBs are below 160, which directly affects the throughput. 
+
+\boxed{C8}",0,0,1,0.1,62,0
+C5,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a drop in throughput, and the average RB count is below 160 in several measurements. 
+
+\boxed{C8}",0,0,1,0.1,54,0
+C1,C8,"The throughput drops below 600Mbps in certain road sections due to a reduction in the number of available resource blocks (RBs) on the PCell, which is indicated by the ""5G KPI PCell Layer1 DL RB Num (Including 0)"" value. This suggests that the PCell is not efficiently utilizing the available RBs, likely due to interference or resource contention. The neighboring cells have high SS-RSRP and BRSRP values, indicating strong signal strength, which may lead to interference. The PCell's Beam Scenario is set to DEFAULT, which results in a vertical beamwidth of 6 degrees, potentially causing coverage issues in certain areas. The most likely root cause is \boxed{C8}.",0,0,0,0.0,150,0
+C3,C8,\boxed{C8},0,0,1,0.1,7,0
+C7,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a drop in throughput, and the average scheduled RBs are below 160 in several measurements. 
+
+\boxed{C8}",0,0,1,0.1,55,0
+C3,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The throughput drops below 600Mbps due to insufficient resource blocks (RBs) being scheduled, which reduces the data rate. The data shows consistent low throughput values, indicating a resource allocation issue. The engineering parameters confirm that the cell is in a low RB scheduling scenario, contributing to the throughput degradation.
+
+\boxed{C8}",0,0,1,0.1,92,0
+C7,C8,\boxed{C8},0,0,1,0.1,7,0
+C6,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a drop in throughput, and the average scheduled RBs are below 160 in several measurements. This indicates a reduction in resource allocation, leading to lower throughput. 
+
+\boxed{C8}",0,0,1,0.1,68,0
+C2,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a drop in throughput, and the average RB count is below 160 in several measurements. The other causes are less likely based on the provided data and engineering parameters. 
+
+\boxed{C8}",0,0,1,0.1,69,0
+C5,C8,"The throughput drops below 600Mbps in certain road sections due to a decrease in the number of available resource blocks (RBs) allocated to the PCell, which is indicated by the ""5G KPI PCell Layer1 DL RB Num (Including 0)"" value dropping below 160. This suggests that the PCell is not being efficiently utilized, leading to lower throughput. The most likely root cause is \boxed{C8}.",0,0,0,0.0,94,0
+C5,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a drop in throughput at certain road sections, and the average scheduled RBs are below 160, indicating insufficient resource allocation. 
+
+\boxed{C8}",0,0,1,0.1,61,0
+C7,C8,"The throughput drops below 600Mbps in certain road sections due to a reduction in the number of available Resource Blocks (RBs) in the PCell Layer1 DL RB Num (Including 0) column. This indicates that the cell is not efficiently utilizing the available RBs, likely due to interference or poor signal quality. The PCell Layer1 DL RB Num (Including 0) is below the expected 160, which affects throughput. The most likely root cause is \boxed{C8}.",0,0,0,0.0,106,0
+C7,C8,"The throughput drops below 600Mbps in certain road sections due to a decrease in the number of available resource blocks (RBs) allocated to the PCell, which is indicated by the ""5G KPI PCell Layer1 DL RB Num (Including 0)"" value. This suggests that the PCell is not being efficiently utilized, leading to lower throughput. The most likely root cause is \boxed{C8}.",0,0,0,0.0,88,0
+C3,C8,"The throughput drops below 600Mbps in certain road sections due to a decrease in the number of scheduled RBs, which is indicated by the ""5G KPI PCell Layer1 DL RB Num (Including 0)"" value. This suggests that the cell is not efficiently utilizing the available resources, likely due to interference or poor signal quality. The most likely root cause is \boxed{C8}.",0,0,0,0.0,84,0
+C6,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a drop in throughput, and the average scheduled RBs are below 160 in certain measurements. 
+
+\boxed{C8}",0,0,1,0.1,55,0
+C2,C8,"The throughput drops below 600Mbps in certain road sections due to a reduction in the number of available radio resources (RBs) on the PCell, as indicated by the ""5G KPI PCell Layer1 DL RB Num (Including 0)"" column. This suggests that the average scheduled RBs are below 160, which directly impacts throughput. 
+
+\boxed{C8}",0,0,1,0.1,84,0
+C6,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a drop in throughput, and the average RB count is below 160 in several measurements. The other causes are less likely based on the provided data and parameters. 
+
+\boxed{C8}",0,0,1,0.1,68,0
+C8,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a drop in throughput, and the average scheduled RBs are consistently below 160, indicating insufficient resource allocation. 
+
+\boxed{C8}",1,1,1,1.1,58,0
+C1,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a drop in throughput, and the average scheduled RBs are consistently below 160, indicating insufficient resource allocation. 
+
+\boxed{C8}",0,0,1,0.1,58,0
+C3,C8,"The throughput drops below 600Mbps in certain road sections due to a reduction in the number of available resource blocks (RBs) on the PCell, which is indicated by the ""5G KPI PCell Layer1 DL RB Num (Including 0)"" value. This suggests that the PCell is not efficiently utilizing the available RBs, leading to lower throughput. The most likely root cause is \boxed{C8}.",0,0,0,0.0,90,0
+C6,C8,\boxed{C8},0,0,1,0.1,7,0
+C7,C8,\boxed{C8},0,0,1,0.1,7,0
+C2,C8,\boxed{C8},0,0,1,0.1,7,0
+C3,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a consistent drop in throughput across multiple timestamps, which is directly related to the average number of scheduled RBs. The throughput is significantly lower than the expected 160 RBs, indicating a resource allocation issue. 
+
+\boxed{C8}",0,0,1,0.1,77,0
+C4,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a drop in throughput, and the average scheduled RBs are below 160 in several measurements. The other causes are less likely based on the provided data and engineering parameters. 
+
+\boxed{C8}",0,0,1,0.1,70,0
+C1,C8,\boxed{C8},0,0,1,0.1,7,0
+C2,C8,\boxed{C8},0,0,1,0.1,7,0
+C4,C8,"The throughput drops below 600Mbps in certain road sections due to a reduction in the number of available resource blocks (RBs) on the PCell, which is indicated by the ""5G KPI PCell Layer1 DL RB Num (Including 0)"" value dropping below 160. This suggests a limitation in the RB allocation, affecting throughput. The PCell's beam scenario is set to SCENARIO_12, which results in a 25-degree vertical beamwidth, potentially causing coverage issues in certain areas. The neighboring cells have high SS-RSRP and BRSRP values, indicating strong signal strength, but the throughput is not improving, suggesting interference or resource contention. 
+
+\boxed{C8}",0,0,1,0.1,151,0
+C4,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a drop in throughput, and the average scheduled RBs are below 160 in several measurements. This indicates a reduction in resource allocation, leading to lower throughput. 
+
+\boxed{C8}",0,0,1,0.1,68,0
+C2,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a consistent drop in throughput, and the average RB count is below 160 in several measurements. 
+
+\boxed{C8}",0,0,1,0.1,55,0
+C2,C8,"The throughput drops below 600Mbps in certain road sections due to a decrease in the number of available resource blocks (RBs) at the PCell layer, which is indicated by the ""5G KPI PCell Layer1 DL RB Num (Including 0)"" value dropping below 160. This suggests a reduction in the number of RBs allocated to the PCell, leading to lower throughput. The most likely root cause is \boxed{C8}.",0,0,0,0.0,98,0
+C1,C8,"The throughput drops below 600Mbps in certain road sections due to a reduction in the number of available resource blocks (RBs) scheduled for the PCell, which is indicated by the ""5G KPI PCell Layer1 DL RB Num (Including 0)"" value dropping below 211. This suggests that the PCell is not being scheduled sufficiently, leading to lower throughput. The most likely root cause is \boxed{C8}.",0,0,0,0.0,94,0
+C1,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a consistent drop in throughput, and the average RB count is below 160 in several measurements. The other causes are less likely based on the provided data and engineering parameters. 
+
+\boxed{C8}",0,0,1,0.1,70,0
+C6,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a consistent drop in throughput across multiple timestamps, indicating a reduction in the number of resource blocks (RBs) scheduled for data transmission. This is a common issue in 5G networks when the scheduler does not allocate sufficient RBs to support the required data rate, especially under high traffic or poor channel conditions. 
+
+\boxed{C8}",0,0,1,0.1,96,0
+C8,C8,"The throughput drop is likely due to a reduction in the number of available resource blocks (RBs) scheduled for the PCell, as indicated by the ""5G KPI PCell Layer1 DL RB Num (Including 0)"" value dropping below 160. This is a common issue in 5G networks when there is a mismatch between the RB allocation and the actual traffic demand, leading to lower throughput. 
+
+\boxed{C8}",1,1,1,1.1,93,0
+C5,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The throughput drops below 600Mbps due to insufficient resource blocks (RBs) being scheduled, which reduces the data rate available to the user. The data shows a consistent drop in throughput, and the average RB count is below 160 in several measurements. 
+
+\boxed{C8}",0,0,1,0.1,86,0
+C2,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The throughput drop is likely due to insufficient resource blocks (RBs) being scheduled, which reduces the data rate. The data shows a significant drop in throughput at certain timestamps, indicating a reduction in RBs. The engineering parameters also show that the cell is using a beam scenario with a vertical beamwidth of 25 degrees, which may affect coverage and RB scheduling. 
+
+\boxed{C8}",0,0,1,0.1,105,0
+C8,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a drop in throughput, and the average scheduled RBs are below 160 in several measurements. This indicates a reduction in resource allocation, leading to lower throughput. 
+
+\boxed{C8}",1,1,1,1.1,68,0
+C5,C8,"The throughput drops below 600Mbps in certain road sections due to a reduction in the number of available resource blocks (RBs) on the PCell, which is indicated by the ""5G KPI PCell Layer1 DL RB Num (Including 0)"" value. This suggests that the PCell is not efficiently utilizing the available RBs, likely due to interference or resource contention. The PCell's beam scenario is set to SCENARIO_9, which has a vertical beamwidth of 25 degrees, potentially causing coverage issues in certain areas. The neighboring cells' PCI values are not unique, and there is interference between the PCell and its neighbors, which could be affecting the throughput. 
+
+\boxed{C8}",0,0,1,0.1,151,0
+C4,C8,"The throughput drops below 600Mbps in certain road sections due to a reduction in the number of available Resource Blocks (RBs) at the PCell, which is indicated by the ""5G KPI PCell Layer1 DL RB Num (Including 0)"" value dropping below 160. This suggests a limitation in the RB allocation, likely caused by interference or resource contention. The neighboring cells have high SS-RSRP and BRSRP values, indicating strong signal strength, which may lead to interference. The most likely root cause is \boxed{C8}.",0,0,0,0.0,119,0
+C5,C8,"The throughput drops below 600Mbps in certain road sections due to a decrease in the number of available Resource Blocks (RBs) scheduled for data transmission. This is indicated by the ""5G KPI PCell Layer1 DL RB Num (Including 0)"" column, which shows values below 177.36 in some measurements. The most likely root cause is \boxed{C8}.",0,0,0,0.0,85,0
+C4,C8,"The throughput drops below 600Mbps in certain road sections due to a reduction in the number of available resource blocks (RBs) scheduled for the PCell, which is indicated by the ""5G KPI PCell Layer1 DL RB Num (Including 0)"" value dropping below 210. This suggests that the PCell is not being scheduled enough RBs, leading to lower throughput. 
+
+\boxed{C8}",0,0,1,0.1,91,0
+C4,C8,"The throughput drops below 600Mbps in certain road sections due to a decrease in the number of available Resource Blocks (RBs) scheduled for the PCell, which is indicated by the ""5G KPI PCell Layer1 DL RB Num (Including 0)"" value dropping below 200. This suggests a reduction in RB allocation, likely caused by interference or resource contention. The neighboring cells have high SS-RSRP and BRSRP values, indicating strong signal strength, which may lead to interference. The PCell's Beam Scenario is set to DEFAULT, which results in a vertical beamwidth of 6 degrees, potentially causing coverage issues in certain road sections. The most likely root cause is \boxed{C8}.",0,0,0,0.0,151,0
+C8,C8,"The throughput drops below 600Mbps in certain road sections due to a decrease in the number of available resource blocks (RBs) on the PCell, which is indicated by the ""5G KPI PCell Layer1 DL RB Num (Including 0)"" column. This suggests that the PCell is not efficiently utilizing the available RBs, leading to lower throughput. The most likely root cause is \boxed{C8}.",1,0,0,0.0,90,0
+C8,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a drop in throughput, and the average RB count is below 160 in several measurements. 
+
+\boxed{C8}",1,1,1,1.1,54,0
+C5,C8,\boxed{C8},0,0,1,0.1,7,0
+C3,C8,\boxed{C8},0,0,1,0.1,7,0
+C6,C8,"The throughput drops below 600Mbps in certain road sections due to a decrease in the number of available resource blocks (RBs) scheduled for the PCell, which directly impacts the data rate. The average scheduled RBs are below 160, leading to reduced throughput. 
+
+\boxed{C8}",0,0,1,0.1,66,0
+C7,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. 
+
+The data shows that the PCell Layer1 DL RB Num (Including 0) is consistently below 160, indicating insufficient resource allocation. This leads to reduced throughput, as fewer resources are available for data transmission. The other causes are less likely based on the provided data and engineering parameters.
+
+\boxed{C8}",0,0,1,0.1,91,0
+C8,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a drop in throughput, and the average RB count is below 160 in several measurements. The engineering parameters indicate that the cell is using the DEFAULT beam scenario with a vertical beamwidth of 6 degrees, which may affect RB scheduling. The test vehicle speed is also high, but this is not the primary cause of the throughput drop. 
+
+\boxed{C8}",1,1,1,1.1,103,0
+C1,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. 
+
+The data shows a drop in throughput, and the average scheduled RBs are below 160, indicating insufficient resources for data transmission. This is consistent with the observed throughput drop in the drive-test data.
+
+\boxed{C8}",0,0,1,0.1,73,0
+C2,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a consistent drop in throughput, and the average RB count is below 160 in several measurements. The other causes are less likely based on the provided data and engineering parameters. 
+
+\boxed{C8}",0,0,1,0.1,70,0
+C8,C8,"The throughput drops below 600Mbps in certain road sections due to a reduction in the number of available resource blocks (RBs) scheduled for the PCell. The engineering parameters show that the cell is in the EXPAND_SCENARIO_2 mode, which increases the vertical beamwidth to 12 degrees, potentially causing interference and reducing RB allocation. The average scheduled RBs are below 160, affecting throughput. 
+
+\boxed{C8}",1,1,1,1.1,95,0
+C2,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a consistent drop in throughput, and the average RB count is below 160 in several measurements. The other causes are less likely based on the provided data and parameters. 
+
+\boxed{C8}",0,0,1,0.1,69,0
+C2,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a consistent drop in throughput across multiple timestamps, indicating a reduction in the number of resource blocks (RBs) scheduled for data transmission. This is a common issue in 5G networks when the scheduler does not allocate sufficient RBs to support the required data rate, especially under high traffic or interference conditions. 
+
+\boxed{C8}",0,0,1,0.1,95,0
+C5,C8,"The throughput drops below 600Mbps in certain road sections due to a reduction in the number of available resource blocks (RBs) scheduled for the PCell, which directly impacts the data rate. The average scheduled RBs are below 160, leading to lower throughput. 
+
+\boxed{C8}",0,0,1,0.1,66,0
+C8,C8,"The throughput drops below 600Mbps in certain road sections due to a reduction in the number of available resource blocks (RBs) scheduled for the PCell, which directly impacts the data rate. The average scheduled RBs are below 160, leading to lower throughput. The most likely root cause is \boxed{C8}.",1,0,0,0.0,71,0
+C4,C8,"The throughput drops below 600Mbps in certain road sections due to a reduction in the number of available resource blocks (RBs) on the PCell, which is indicated by the ""5G KPI PCell Layer1 DL RB Num (Including 0)"" value dropping below 160. This suggests that the PCell is not efficiently utilizing the available RBs, leading to lower throughput. The PCell's beam scenario is set to DEFAULT, which results in a vertical beamwidth of 6 degrees, potentially causing interference or reduced coverage efficiency. The test vehicle speed is within the normal range (10–38 km/h), so C7 is not the cause. The neighboring cells have varying PCI values, but there is no evidence of interference from neighboring cells. The most likely root cause is \boxed{C8}.",0,0,0,0.0,172,0
+C3,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a drop in throughput, and the average scheduled RBs are below 160 in several measurements. 
+
+\boxed{C8}",0,0,1,0.1,55,0
+C8,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. 
+
+The data shows that the average scheduled RBs are below 160 in several measurements, which directly impacts the user plane throughput. The beam scenario and vertical beamwidth settings do not appear to be the primary issue, and there is no evidence of interference or coverage issues. The test vehicle speed is within acceptable limits, and neighboring cells do not show significant interference. 
+
+\boxed{C8}",1,1,1,1.1,105,0
+C4,C8,"The throughput drops below 600Mbps in certain road sections due to a reduction in the number of available resource blocks (RBs) scheduled for the PCell, which is indicated by the ""5G KPI PCell Layer1 DL RB Num (Including 0)"" value dropping below 211. This suggests that the PCell is not being scheduled enough RBs, leading to lower throughput. The most likely root cause is \boxed{C8}.",0,0,0,0.0,96,0
+C5,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a drop in throughput, and the average RB count is below 160 in several measurements. 
+
+\boxed{C8}",0,0,1,0.1,54,0
+C3,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a drop in throughput, and the average scheduled RBs are below 160 in certain measurements. 
+
+\boxed{C8}",0,0,1,0.1,55,0
+C8,C8,\boxed{C8},1,1,1,1.1,7,0
+C5,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows that the throughput drops significantly at certain points, and the average RB count is below 160, indicating insufficient resource allocation. 
+
+\boxed{C8}",0,0,1,0.1,60,0
+C8,C8,"The throughput drops below 600Mbps in certain road sections due to a decrease in the number of available resource blocks (RBs) at the PCell, which is indicated by the ""5G KPI PCell Layer1 DL RB Num (Including 0)"" column. This suggests that the PCell is not efficiently utilizing the available RBs, leading to lower throughput. The most likely root cause is \boxed{C8}.",1,0,0,0.0,90,0
+C6,C8,\boxed{C8},0,0,1,0.1,7,0
+C2,C8,"The throughput drops below 600Mbps in certain road sections, likely due to a reduction in the number of available resource blocks (RBs) allocated to the PCell. The average scheduled RBs are below 160, which directly affects the throughput. 
+
+\boxed{C8}",0,0,1,0.1,62,0
+C8,C8,"The throughput drops below 600Mbps in certain road sections due to a reduction in the number of available resource blocks (RBs) on the PCell, which is indicated by the ""5G KPI PCell Layer1 DL RB Num (Including 0)"" value dropping below 210. This suggests that the PCell is not efficiently utilizing the available RBs, leading to lower throughput. The most likely root cause is \boxed{C8}.",1,0,0,0.0,96,0
+C6,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a drop in throughput, and the average scheduled RBs are consistently below 160, indicating insufficient resource allocation. 
+
+\boxed{C8}",0,0,1,0.1,58,0
+C5,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a consistent drop in throughput, and the average RB count is below 160 in several measurements. This indicates a resource allocation issue, likely due to interference or contention in the network. 
+
+\boxed{C8}",0,0,1,0.1,72,0
+C2,C8,"The throughput drops below 600Mbps in certain road sections, likely due to reduced RB allocation. The average scheduled RBs are below 160, which directly affects throughput. The cell's Beam Scenario is set to DEFAULT, resulting in a vertical beamwidth of 6 degrees. This may lead to interference or coverage issues in certain areas. 
+
+\boxed{C8}",0,0,1,0.1,79,0
+C7,C8,"The throughput drops below 600Mbps in certain road sections due to a reduction in the number of available Resource Blocks (RBs) on the PCell, which is indicated by the ""Average scheduled RBs are below 160"" value. This suggests a resource allocation issue, likely caused by interference or congestion in the network. The neighboring cell's PCI (Physical Cell Identity) and SS-RSRP (Signal Strength Reference Power) values indicate potential interference or poor signal quality. The most likely root cause is \boxed{C8}.",0,0,0,0.0,112,0
+C1,C8,\boxed{C8},0,0,1,0.1,7,0
+C2,C8,"The throughput drops below 600Mbps in certain road sections due to a reduction in the number of available Resource Blocks (RBs) at the PCell layer, as indicated by the ""5G KPI PCell Layer1 DL RB Num (Including 0)"" column. This suggests that the cell is not efficiently utilizing the available RBs, likely due to interference or resource contention. The average scheduled RBs are below 160, which directly impacts throughput. 
+
+\boxed{C8}",0,0,1,0.1,104,0
+C6,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The throughput drops below 600Mbps due to insufficient resource blocks (RBs) being scheduled for the PCell, leading to reduced data transmission capacity. The data shows consistent low throughput values, indicating a lack of RBs being allocated. The engineering parameters confirm that the PCell is using a default beam scenario with a vertical beamwidth of 6 degrees, which may not be optimal for RB scheduling. 
+
+\boxed{C8}",0,0,1,0.1,113,0
+C6,C8,"The throughput drops below 600Mbps in certain road sections due to a decrease in the number of available resource blocks (RBs) scheduled for the PCell, which directly impacts the data rate. The average scheduled RBs are below 160, leading to reduced throughput. The most likely root cause is \boxed{C8}.",0,0,0,0.0,71,0
+C6,C8,\boxed{C8},0,0,1,0.1,7,0
+C3,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a consistent drop in throughput, and the average RB count is below 160 in several measurements. 
+
+\boxed{C8}",0,0,1,0.1,55,0
+C2,C8,"The throughput drops below 600Mbps in certain road sections due to a reduction in the number of available resource blocks (RBs) scheduled for the PCell, which is indicated by the ""5G KPI PCell Layer1 DL RB Num (Including 0)"" value dropping below 160. This suggests a limitation in the RB allocation, affecting the overall throughput. The PCell's beam scenario is set to DEFAULT, which results in a vertical beamwidth of 6 degrees, potentially causing coverage issues in certain areas. The test vehicle speed is below 40km/h, which is within the acceptable range for 5G performance, so C7 is not the cause. The neighboring cells' PCI values are not conflicting with the serving cell's PCI, so C6 is not the cause. The neighboring cells' SS-RSRP and SS-SINR values are within acceptable ranges, so C4 and C3 are not the cause. The serving cell's downtilt angle is 255, which is the default value, so C1 is not the cause. Therefore, the most likely root cause is \boxed{C8}.",0,0,0,0.0,237,0
+C4,C8,"The throughput drops below 600Mbps in certain road sections due to a decrease in the number of available resource blocks (RBs) on the PCell, which is indicated by the ""5G KPI PCell Layer1 DL RB Num (Including 0)"" value dropping below 200. This suggests a reduction in the number of RBs allocated to the PCell, which directly impacts throughput. The PCell's RB allocation is influenced by the Beam Scenario, and in this case, the Beam Scenario is set to SCENARIO_9, which has a vertical beamwidth of 25 degrees. This may lead to interference or reduced RB availability due to overlapping with neighboring cells. The most likely root cause is \boxed{C8}.",0,0,0,0.0,154,0
+C5,C8,"The throughput drops below 600Mbps in certain road sections due to a reduction in the number of available resource blocks (RBs) on the PCell, which is indicated by the ""5G KPI PCell Layer1 DL RB Num (Including 0)"" value. This suggests that the PCell is not efficiently utilizing the available RBs, likely due to interference or resource contention. The PCell's beam scenario is set to SCENARIO_12, which results in a 25-degree vertical beamwidth, potentially causing coverage issues in certain areas. The neighboring cells have similar PCI values, leading to potential interference. 
+
+\boxed{C8}",0,0,1,0.1,136,0
+C4,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a drop in throughput, and the average scheduled RBs are below 160 in several measurements. This indicates a reduction in resource allocation, leading to lower throughput. 
+
+\boxed{C8}",0,0,1,0.1,68,0
+C2,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a drop in throughput (e.g., 427.51 Mbps at 13:38:15, 349.91 Mbps at 13:38:17) and a consistent decrease in the number of scheduled RBs (e.g., 211.23 RBs at 13:38:12, 193.82 RBs at 13:38:13). This indicates reduced resource allocation, leading to lower throughput. 
+
+\boxed{C8}",0,0,1,0.1,146,0
+C5,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The throughput drops below 600Mbps due to insufficient RBs being scheduled for the PCell, leading to reduced data transmission capacity. The data shows a consistent decrease in throughput, indicating a stable issue with RB scheduling. The engineering parameters confirm that the PCell is using a default beam scenario with a vertical beamwidth of 6 degrees, which is typical for a 5G network, and the RB scheduling is not explicitly reported as below 160. 
+
+\boxed{C8}",0,0,1,0.1,125,0
+C7,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a drop in throughput, and the average scheduled RBs are below 160 in several measurements. The other causes are less likely based on the provided data and engineering parameters. 
+
+\boxed{C8}",0,0,1,0.1,70,0
+C3,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. 
+
+The data shows that the PCell Layer1 DL RB Num (Including 0) is below 160 during several measurements, indicating insufficient resource allocation. This directly impacts the user plane throughput, as fewer RBs mean lower data transmission capacity. 
+
+The other causes, such as C1–C7, are less likely due to the consistent low throughput and the lack of interference or coverage issues in the data. 
+
+\boxed{C8}",0,0,1,0.1,116,0
+C3,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a drop in throughput, and the average scheduled RBs are below 160 in several measurements. This indicates a reduction in resource allocation, leading to lower throughput. 
+
+\boxed{C8}",0,0,1,0.1,68,0
+C3,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. 
+
+The data shows that the PCell Layer1 DL RB Num (Including 0) is below 160 in several measurements, indicating insufficient resource allocation. This directly impacts the user plane throughput, as fewer RBs mean less data transmission capacity. 
+
+The engineering parameters show that the serving cell is in the DEFAULT beam scenario with a vertical beamwidth of 6 degrees, and the PCell RF Serving PCI is 441, which is a common PCI for 5G networks. The neighbor cell PCI values are also consistent with typical 5G configurations, but the throughput drops significantly in certain road sections.
+
+\boxed{C8}",0,0,1,0.1,155,0
+C7,C8,"The throughput drops below 600Mbps in certain road sections due to a decrease in the number of available resource blocks (RBs) allocated to the PCell, which is indicated by the ""5G KPI PCell Layer1 DL RB Num (Including 0)"" value dropping below 160. This suggests that the PCell is not being efficiently utilized, leading to lower throughput. The most likely root cause is \boxed{C8}.",0,0,0,0.0,94,0
+C1,C8,\boxed{C8},0,0,1,0.1,7,0
+C4,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a consistent drop in throughput across multiple timestamps, indicating a reduction in the number of resource blocks (RBs) scheduled for data transmission. This is consistent with the observed low throughput values and the lack of significant interference or coverage issues. 
+
+\boxed{C8}",0,0,1,0.1,80,0
+C7,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. 
+
+The data shows that the PCell Layer1 DL RB Num (Including 0) is below 160 in several measurements, indicating insufficient resource allocation. This directly impacts the user plane throughput, as fewer RBs mean lower data transmission capacity. 
+
+The engineering parameters show that the serving cell's Beam Scenario is set to SCENARIO_13, which has a vertical beamwidth of 25 degrees, potentially causing coverage issues in certain road sections. However, the primary issue is the low RB allocation, not the beamwidth.
+
+\boxed{C8}",0,0,1,0.1,139,0
+C2,C8,"The throughput drops below 600Mbps in certain road sections due to a reduction in the number of available resource blocks (RBs) on the PCell, which is indicated by the ""5G KPI PCell Layer1 DL RB Num (Including 0)"" value dropping below 210. This suggests that the PCell is not efficiently utilizing the available RBs, leading to lower throughput. The most likely root cause is \boxed{C8}.",0,0,0,0.0,96,0
+C3,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. 
+
+The data shows that the PCell Layer1 DL RB Num (Including 0) is below 160 in several measurements, indicating insufficient resource allocation. This directly impacts the user plane throughput, as fewer RBs mean less data transmission capacity. 
+
+The beam scenario and vertical beamwidth settings do not appear to be the primary issue, as the throughput drop is consistent across multiple measurements and not tied to specific beam scenarios. 
+
+\boxed{C8}",0,0,1,0.1,117,0
+C8,C8,"The throughput drops below 600Mbps in certain road sections due to a decrease in the number of available resource blocks (RBs) at the PCell layer, which is indicated by the ""5G KPI PCell Layer1 DL RB Num (Including 0)"" value dropping below 160. This suggests a reduction in the number of RBs allocated to the PCell, affecting throughput. The PCell is using a beam scenario with a vertical beamwidth of 25 degrees (SCENARIO_12), which may lead to coverage issues and reduced RB allocation. The most likely root cause is \boxed{C8}.",1,0,0,0.0,132,0
+C1,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. 
+
+The data shows a drop in throughput, and the average scheduled RBs are consistently below 160, indicating insufficient resource allocation. This is the most plausible explanation for the observed throughput degradation.
+
+\boxed{C8}",0,0,1,0.1,70,0
+C4,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The throughput drops below 600Mbps due to insufficient resource blocks (RBs) being scheduled, which reduces the data transmission capacity. The data shows a consistent decrease in throughput, and the average RB count is below 160 in several measurements. 
+
+\boxed{C8}",0,0,1,0.1,83,0
+C2,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a drop in throughput, and the average scheduled RBs are consistently below 160, indicating insufficient resource allocation. 
+
+\boxed{C8}",0,0,1,0.1,58,0
+C5,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a drop in throughput, and the average RB count is below 160 in several measurements. The other causes are less likely based on the provided data and parameters. 
+
+\boxed{C8}",0,0,1,0.1,68,0
+C5,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The throughput drops below 600Mbps due to insufficient RBs being scheduled for the PCell, leading to reduced data transmission capacity. The data shows a consistent drop in throughput, and the average RB count is below 160 in several measurements. The engineering parameters confirm that the PCell is using a default beam scenario with a vertical beamwidth of 6 degrees, which may not be optimal for the current traffic load. 
+
+\boxed{C8}",0,0,1,0.1,118,0
+C2,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput.  
+The data shows a drop in throughput, and the average scheduled RBs are below 160 in several measurements.  
+This indicates a reduction in resource allocation, leading to lower throughput.  
+\boxed{C8}",0,0,1,0.1,70,0
+C4,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a drop in throughput, and the average scheduled RBs are below 160 in several measurements. 
+
+\boxed{C8}",0,0,1,0.1,55,0
+C7,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a consistent drop in throughput, and the average RB count is below 160 in several measurements. The other causes are less likely based on the provided data and engineering parameters. 
+
+\boxed{C8}",0,0,1,0.1,70,0
+C6,C8,"The throughput drops below 600Mbps in certain road sections due to a reduction in the number of available Resource Blocks (RBs) allocated to the PCell, which is indicated by the ""5G KPI PCell Layer1 DL RB Num (Including 0)"" value dropping below 160. This suggests a limitation in the RB allocation, affecting throughput. The PCell's RB allocation is influenced by the Beam Scenario, which in this case is set to DEFAULT, leading to a vertical beamwidth of 6 degrees. The actual downtilt angle is 255, which is the default value, but the beamwidth is not significantly affected by this. The neighboring cells' PCI values are not causing interference, and the SS-RSRP and SS-SINR values are within acceptable ranges. The most likely root cause is \boxed{C8}.",0,0,0,0.0,178,0
+C1,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows the average scheduled RBs are consistently around 210, which is above 160, so this is not the primary issue. The throughput drops are likely due to interference or resource contention in the network. The data shows that the serving cell's PCI is 729, and there are neighboring cells with PCI 467 and 394, which may cause interference. However, the most direct cause of the throughput drop is the average RBs being below 160, which affects throughput. 
+
+\boxed{C8}",0,0,1,0.1,141,0
+C6,C8,"The throughput drops below 600Mbps in certain road sections due to a reduction in the number of available resource blocks (RBs) on the PCell, which is indicated by the ""5G KPI PCell Layer1 DL RB Num (Including 0)"" value. This suggests that the PCell is not efficiently utilizing the available RBs, likely due to interference or resource contention. The PCell's Beam Scenario is set to SCENARIO_9, which results in a vertical beamwidth of 25 degrees, potentially causing coverage issues in certain areas. The neighboring cells' PCI values are not unique, leading to potential interference. The most likely root cause is \boxed{C8}.",0,0,0,0.0,143,0
+C7,C8,"The throughput drops below 600Mbps in certain road sections due to a reduction in the number of available Resource Blocks (RBs) on the PCell, which is indicated by the ""5G KPI PCell Layer1 DL RB Num (Including 0)"" value dropping below 208. This suggests a decrease in RB allocation, likely caused by interference or resource contention. The neighboring cells have high SS-RSRP and BRSRP values, indicating strong signal strength, which may lead to interference. The PCell's Beam Scenario is set to DEFAULT, resulting in a vertical beamwidth of 6 degrees, which may not be optimal for coverage in certain road sections. The most likely root cause is \boxed{C8}.",0,0,0,0.0,152,0
+C4,C8,\boxed{C8},0,0,1,0.1,7,0
+C7,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. 
+
+The data shows that the average scheduled RBs are consistently below 160, which directly impacts the user plane throughput. The throughput drops below 600Mbps due to insufficient RBs being scheduled for data transmission. 
+
+\boxed{C8}",0,0,1,0.1,77,0
+C7,C8,"The throughput drops below 600Mbps in certain road sections due to a reduction in the number of available resource blocks (RBs) scheduled for the PCell, which is indicated by the ""5G KPI PCell Layer1 DL RB Num (Including 0)"" value dropping below 211. This suggests that the PCell is not being scheduled enough RBs, leading to lower throughput. The most likely root cause is \boxed{C8}.",0,0,0,0.0,96,0
+C4,C8,"The throughput drops below 600Mbps in certain road sections due to a reduction in the number of available resource blocks (RBs) on the PCell, which is indicated by the ""5G KPI PCell Layer1 DL RB Num (Including 0)"" value. This suggests that the PCell is not efficiently utilizing the available RBs, likely due to interference or resource contention. The neighboring cells have high SS-RSRP and BRSRP values, indicating strong signal strength, which may lead to interference or resource contention. The most likely root cause is \boxed{C8}.",0,0,0,0.0,122,0
+C2,C8,\boxed{C8},0,0,1,0.1,7,0
+C5,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The throughput drops below 600Mbps due to insufficient resource blocks (RBs) being scheduled for the PCell, leading to reduced data transmission capacity. The data shows a consistent decrease in throughput, indicating a resource allocation issue. The average RB count is below the threshold of 160, which directly impacts the throughput performance.
+
+\boxed{C8}",0,0,1,0.1,98,0
+C4,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The throughput drops below 600Mbps due to a reduced number of resource blocks (RBs) being scheduled, which directly impacts the data rate. The data shows a consistent decrease in throughput across multiple timestamps, indicating a persistent issue with RB scheduling. The engineering parameters confirm that the cell is operating in a default beam scenario with a vertical beamwidth of 6 degrees, which is typical for a 5G cell, and the RB scheduling is not explicitly reported as a problem. 
+
+\boxed{C8}",0,0,1,0.1,128,0
+C8,C8,"The throughput drops below 600Mbps in certain road sections due to a reduction in the number of available resource blocks (RBs) at the PCell, which is indicated by the ""5G KPI PCell Layer1 DL RB Num (Including 0)"" value. This suggests that the PCell is not efficiently utilizing the available RBs, likely due to interference or resource contention. The neighboring cells' PCI values are similar to the PCell's PCI, leading to potential interference. The most likely root cause is \boxed{C8}.",1,0,0,0.0,113,0
+C5,C8,\boxed{C8},0,0,1,0.1,7,0
+C1,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. This is supported by the consistent low throughput values (e.g., 1053.11, 473.12, 477.56, 424.08, 418.18, 794.94, 769.29, 874.62, 819.0, 754.42) across multiple timestamps, indicating reduced resource allocation. 
+
+\boxed{C8}",0,0,1,0.1,133,0
+C1,C8,"The throughput drops below 600Mbps in certain road sections due to a reduction in the number of available Resource Blocks (RBs) on the PCell, which is indicated by the ""5G KPI PCell Layer1 DL RB Num (Including 0)"" value dropping below 210. This suggests that the PCell is not efficiently utilizing the available RBs, likely due to interference or resource contention. The PCell's Beam Scenario is set to DEFAULT, which results in a vertical beamwidth of 6 degrees, but the neighboring cells' PCI values are overlapping, leading to interference. The most likely root cause is \boxed{C8}.",0,0,0,0.0,136,0
+C8,C8,"The throughput drops below 600Mbps in certain road sections due to a decrease in the number of available resource blocks (RBs) scheduled for the PCell. The average scheduled RBs are below 160, which directly affects the throughput. 
+
+\boxed{C8}",1,1,1,1.1,60,0
+C4,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows that the average scheduled RBs are consistently below 160, which directly impacts the user plane throughput. 
+
+\boxed{C8}",0,0,1,0.1,56,0
+C1,C8,"The throughput drops below 600Mbps in certain road sections due to a reduction in the number of available resource blocks (RBs) scheduled for the PCell, which is indicated by the ""5G KPI PCell Layer1 DL RB Num (Including 0)"" value dropping below 160. This suggests a limitation in the RB allocation, affecting throughput. The PCell is likely experiencing RB contention or resource allocation issues, possibly due to interference or network load. The most likely root cause is \boxed{C8}.",0,0,0,0.0,110,0
+C2,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a drop in throughput, and the average scheduled RBs are below 160 in certain measurements. 
+
+\boxed{C8}",0,0,1,0.1,55,0
+C1,C8,"The throughput drops below 600Mbps in certain road sections due to a decrease in the number of available resource blocks (RBs) scheduled for the PCell, which directly impacts the data rate. The average scheduled RBs are below 160, leading to reduced throughput. 
+
+\boxed{C8}",0,0,1,0.1,66,0
+C8,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows that at certain timestamps, the average scheduled RBs are below 160, leading to reduced throughput. The other causes are less likely based on the provided data and engineering parameters. 
+
+\boxed{C8}",1,1,1,1.1,71,0
+C3,C8,"The throughput drops below 600Mbps in certain road sections due to a decrease in the number of available resource blocks (RBs) scheduled for the PCell, which is indicated by the ""5G KPI PCell Layer1 DL RB Num (Including 0)"" column. This suggests that the PCell is not being efficiently scheduled, leading to lower throughput. 
+
+\boxed{C8}",0,0,1,0.1,83,0
+C3,C8,"The throughput drops below 600Mbps in certain road sections due to a decrease in the number of available resource blocks (RBs) scheduled for the PCell, which directly impacts the data rate. The average scheduled RBs are below 160, leading to reduced throughput. The most likely root cause is \boxed{C8}.",0,0,0,0.0,71,0
+C7,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a drop in throughput, and the average scheduled RBs are consistently below 160, indicating insufficient resource allocation. 
+
+\boxed{C8}",0,0,1,0.1,58,0
+C4,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a drop in throughput, and the average scheduled RBs are consistently below 160, indicating insufficient resource allocation. 
+
+\boxed{C8}",0,0,1,0.1,58,0
+C7,C8,"The throughput drops below 600Mbps in certain road sections due to a reduction in the number of available resource blocks (RBs) on the PCell, which is indicated by the ""5G KPI PCell Layer1 DL RB Num (Including 0)"" value dropping below 211. This suggests that the PCell is not efficiently utilizing the available RBs, leading to lower throughput. The PCell's Beam Scenario is set to SCENARIO_12, which results in a 25-degree vertical beamwidth, potentially causing coverage issues and reduced RB availability. The neighboring cells have high SS-RSRP and BRSRP values, indicating strong signal strength, which may lead to interference or resource contention. The most likely root cause is \boxed{C8}.",0,0,0,0.0,161,0
+C7,C8,"The throughput drops below 600Mbps in certain road sections due to a decrease in the number of available resource blocks (RBs) on the PCell, which is indicated by the ""5G KPI PCell Layer1 DL RB Num (Including 0)"" value dropping below 210. This suggests a reduction in RB allocation, likely caused by interference or resource contention. The neighboring cells have high BRSRP values, indicating strong signal strength, which may lead to interference. The PCell's beam scenario is set to DEFAULT, which results in a vertical beamwidth of 6 degrees, potentially causing weak coverage at the far end. The most likely root cause is \boxed{C8}.",0,0,0,0.0,145,0
+C7,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a drop in throughput, and the average scheduled RBs are below 160 in several measurements. 
+
+\boxed{C8}",0,0,1,0.1,55,0
+C8,C8,"The throughput drops below 600Mbps in certain road sections due to a reduction in the number of available resource blocks (RBs) on the PCell, which is indicated by the ""5G KPI PCell Layer1 DL RB Num (Including 0)"" value dropping below 200. This suggests that the PCell is not efficiently utilizing the available RBs, leading to lower throughput. The most likely root cause is \boxed{C8}.",1,0,0,0.0,96,0
+C7,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. 
+
+The data shows a significant drop in throughput (e.g., 583.8 Mbps at 72 km/h, then 492.8 Mbps at 40 km/h, and 471.7 Mbps at 78 km/h), which indicates a reduction in the number of resource blocks (RBs) scheduled. This is consistent with C8, as lower RBs directly impact throughput. 
+
+\boxed{C8}",0,0,1,0.1,119,0
+C1,C8,"The throughput drops below 600Mbps in certain road sections, and the most likely cause is that the average scheduled RBs are below 160, affecting throughput. This is supported by the observation that the average scheduled RBs are consistently below 160 across the test periods. The other causes, such as interference or coverage issues, are less likely based on the provided data and parameters. 
+
+\boxed{C8}",0,0,1,0.1,90,0
+C1,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a consistent drop in throughput, and the average RB count is below 160 in several measurements. 
+
+\boxed{C8}",0,0,1,0.1,55,0
+C2,C8,"The throughput drops below 600Mbps in certain road sections due to a reduction in the number of available resource blocks (RBs) scheduled for the PCell, which is indicated by the ""5G KPI PCell Layer1 DL RB Num (Including 0)"" value dropping below 210. This suggests that the PCell is not being scheduled enough RBs, leading to lower throughput. The most likely root cause is \boxed{C8}.",0,0,0,0.0,96,0
+C1,C8,"The throughput drops below 600Mbps in certain road sections due to a decrease in the number of available resource blocks (RBs) scheduled for the PCell, which is indicated by the ""5G KPI PCell Layer1 DL RB Num (Including 0)"" value. This suggests that the PCell is not being efficiently scheduled, leading to lower throughput. The most likely root cause is \boxed{C8}.",0,0,0,0.0,88,0
+C1,C8,"The throughput drops below 600Mbps in certain road sections due to a decrease in the number of available resource blocks (RBs) at the PCell, which is indicated by the ""5G KPI PCell Layer1 DL RB Num (Including 0)"" value. This suggests that the PCell is not efficiently utilizing the available RBs, leading to lower throughput. The PCell's Beam Scenario is set to SCENARIO_4, which results in a vertical beamwidth of 25 degrees, potentially causing coverage issues and reduced RB availability. The most likely root cause is \boxed{C8}.",0,0,0,0.0,126,0
+C3,C8,"The throughput drops below 600Mbps in certain road sections due to a reduction in the number of available resource blocks (RBs) on the PCell, which is indicated by the ""5G KPI PCell Layer1 DL RB Num (Including 0)"" value dropping below 160. This suggests that the PCell is not efficiently utilizing the available RBs, leading to lower throughput. The most likely root cause is \boxed{C8}.",0,0,0,0.0,96,0
+C6,C8,"The throughput drops below 600Mbps in certain road sections due to a reduction in the number of available Resource Blocks (RBs) at the PCell, which is indicated by the ""5G KPI PCell Layer1 DL RB Num (Including 0)"" value dropping below 160. This suggests a limitation in the RB allocation, likely caused by interference or resource contention. The neighboring cells have high SS-RSRP and BRSRP values, indicating strong signal strength, which may lead to interference. The most likely root cause is \boxed{C8}.",0,0,0,0.0,119,0
+C7,C8,"The throughput drops below 600Mbps in certain road sections, likely due to a reduction in the number of available resource blocks (RBs) on the PCell. The average scheduled RBs are below 160, which directly impacts the throughput. 
+
+\boxed{C8}",0,0,1,0.1,61,0
+C3,C8,\boxed{C8},0,0,1,0.1,7,0
+C7,C8,"The throughput drops below 600Mbps in certain road sections due to a reduction in the number of available resource blocks (RBs) scheduled for the PCell, which is indicated by the ""5G KPI PCell Layer1 DL RB Num (Including 0)"" value dropping below 210. This is most likely caused by the PCell being scheduled fewer RBs due to interference or resource contention. The neighboring cells have high SS-RSRP and BRSRP values, suggesting strong signal strength, which may lead to interference or resource contention. The most likely root cause is \boxed{C8}.",0,0,0,0.0,127,0
+C1,C8,"The throughput drop is likely due to a reduction in the number of available resource blocks (RBs) on the PCell, as indicated by the ""5G KPI PCell Layer1 DL RB Num (Including 0)"" column. This suggests a decrease in the number of RBs allocated to the PCell, which directly impacts throughput. The most likely root cause is \boxed{C8}.",0,0,0,0.0,82,0
+C8,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a drop in throughput, and the average scheduled RBs are consistently below 160, indicating insufficient resource allocation. 
+
+\boxed{C8}",1,1,1,1.1,58,0
+C5,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. 
+
+The data shows a drop in throughput (e.g., 665.3 Mbps to 1432.86 Mbps), which is consistent with a reduction in the number of scheduled RBs. The cell's Beam Scenario is set to DEFAULT, and the vertical beamwidth is 6 degrees, which is typical for a default scenario. The throughput drop is likely due to a reduction in RB allocation, possibly caused by interference or resource contention.
+
+\boxed{C8}",0,0,1,0.1,123,0
+C5,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a drop in throughput, and the average scheduled RBs are consistently below 160, indicating insufficient resource allocation. 
+
+\boxed{C8}",0,0,1,0.1,58,0
+C5,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. 
+
+The data shows a consistent drop in the 5G KPI PCell Layer1 DL RB Num (Including 0) across multiple timestamps, indicating reduced resource allocation. This directly impacts the user plane throughput, as fewer RBs mean less data transmission capacity. 
+
+The engineering parameters confirm that the cell is using the DEFAULT beam scenario with a vertical beamwidth of 6 degrees, which is typical for a 5G cell, and the PCI values are consistent across the network. 
+
+\boxed{C8}",0,0,1,0.1,128,0
+C5,C8,"The throughput drops below 600Mbps in certain road sections, likely due to a reduction in the number of available resource blocks (RBs) allocated to the PCell. The average scheduled RBs are below 160, which directly affects the throughput. 
+
+\boxed{C8}",0,0,1,0.1,62,0
+C1,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. 
+
+The data shows that the average scheduled RBs are consistently below 160, which directly impacts the throughput. The throughput drops below 600Mbps in certain road sections, indicating a reduction in the number of resource blocks (RBs) allocated to the user. This is a direct result of the average RBs being below the minimum required for optimal performance.
+
+\boxed{C8}",0,0,1,0.1,105,0
+C8,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a drop in throughput, and the average scheduled RBs are below 160 in several measurements. 
+
+\boxed{C8}",1,1,1,1.1,55,0
+C3,C8,"The throughput drops below 600Mbps in certain road sections due to a reduction in the number of available Resource Blocks (RBs) at the PCell, which is indicated by the ""5G KPI PCell Layer1 DL RB Num (Including 0)"" value dropping below 200. This suggests a decrease in RB allocation, likely caused by interference or resource contention. The neighboring cells have high SS-RSRP and BRSRP values, indicating strong signal strength, which may lead to interference. The PCell's Beam Scenario is set to DEFAULT, which results in a vertical beamwidth of 6 degrees, potentially causing coverage issues in certain road sections. The most likely root cause is \boxed{C8}.",0,0,0,0.0,150,0
+C7,C8,"The throughput drops below 600Mbps in certain road sections due to a reduction in the number of available resource blocks (RBs) on the PCell, which is indicated by the ""5G KPI PCell Layer1 DL RB Num (Including 0)"" value dropping below 210. This suggests that the PCell is not efficiently utilizing the available RBs, leading to lower throughput. The most likely root cause is \boxed{C8}.",0,0,0,0.0,96,0
+C2,C8,"The throughput drops below 600Mbps in certain road sections due to a reduction in the number of available resource blocks (RBs) allocated to the PCell, which is indicated by the ""5G KPI PCell Layer1 DL RB Num (Including 0)"" value dropping below 160. This suggests that the PCell is not receiving sufficient RBs, leading to lower throughput. The most likely root cause is \boxed{C8}.",0,0,0,0.0,95,0
+C2,C8,"The throughput drops below 600Mbps in certain road sections due to a reduction in the number of available resource blocks (RBs) scheduled for the PCell, which is indicated by the ""5G KPI PCell Layer1 DL RB Num (Including 0)"" value dropping below 200. This suggests a decrease in RB allocation, likely caused by interference or resource contention. The neighboring cells have high SS-RSRP and BRSRP values, indicating strong signal strength, which may lead to interference. The PCell's beam scenario is set to DEFAULT, which results in a vertical beamwidth of 6 degrees, potentially causing coverage issues in certain road sections. The most likely root cause is \boxed{C8}.",0,0,0,0.0,151,0
+C4,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a consistent drop in throughput, and the average RB count is below 160 in several measurements. 
+
+\boxed{C8}",0,0,1,0.1,55,0
+C6,C8,"The throughput drops below 600Mbps in certain road sections due to a reduction in the number of available resource blocks (RBs) on the PCell, which is indicated by the ""5G KPI PCell Layer1 DL RB Num (Including 0)"" value dropping below 160. This suggests that the PCell is not efficiently utilizing the available RBs, leading to lower throughput. The most likely root cause is \boxed{C8}.",0,0,0,0.0,96,0
+C2,C8,"The throughput drops below 600Mbps in certain road sections due to a reduction in the number of available resource blocks (RBs) scheduled for the PCell, which is indicated by the ""5G KPI PCell Layer1 DL RB Num (Including 0)"" value dropping below 160. This suggests a limitation in the RB allocation, leading to lower throughput. The most likely root cause is \boxed{C8}.",0,0,0,0.0,91,0
+C6,C8,"The throughput drops below 600Mbps in certain road sections due to a decrease in the number of available resource blocks (RBs) scheduled for the PCell, which is indicated by the ""5G KPI PCell Layer1 DL RB Num (Including 0)"" value dropping below 160. This suggests a reduction in RB allocation, likely caused by interference or resource contention. The neighboring cells have higher throughput, indicating that the PCell is not efficiently utilizing its RBs. The most likely root cause is \boxed{C8}.",0,0,0,0.0,113,0
+C4,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. 
+
+The data shows that the PCell Layer1 DL RB Num (Including 0) is consistently below 160, indicating insufficient resource allocation. This leads to reduced throughput, especially during periods of high traffic or low RB availability. 
+
+The beam scenario is set to SCENARIO_7, which has a vertical beamwidth of 12 degrees, and the cell is in a road section with frequent movement, which may impact RB scheduling and throughput.
+
+\boxed{C8}",0,0,1,0.1,122,0
+C4,C8,"The throughput drops below 600Mbps in certain road sections due to a reduction in the number of available resource blocks (RBs) used for data transmission. This is indicated by the ""5G KPI PCell Layer1 DL RB Num (Including 0)"" column, which shows values below 200 for some timestamps. The most likely root cause is \boxed{C8}.",0,0,0,0.0,82,0
+C2,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a drop in throughput, and the average RB count is below 160 in several measurements. The other causes are less likely based on the provided data and parameters. 
+
+\boxed{C8}",0,0,1,0.1,68,0
+C8,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The throughput drops below 600Mbps due to insufficient resource blocks (RBs) being scheduled, which reduces the data transmission capacity. The data shows a consistent drop in throughput across multiple timestamps, indicating a persistent issue with RB scheduling. The engineering parameters confirm that the cell is using a default beam scenario with a vertical beamwidth of 6 degrees, which may not be optimal for high throughput. 
+
+\boxed{C8}",1,1,1,1.1,111,0
+C6,C8,"The throughput drops below 600Mbps in certain road sections, likely due to reduced RB allocation. The average scheduled RBs are below 160, which directly affects throughput. The most likely root cause is \boxed{C8}.",0,0,0,0.0,51,0
+C5,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a consistent drop in throughput, and the average RB count is below 160 in several measurements. 
+
+\boxed{C8}",0,0,1,0.1,55,0
+C8,C8,"The throughput drops below 600Mbps in certain road sections due to a reduction in the number of available resource blocks (RBs) on the PCell, which is indicated by the ""5G KPI PCell Layer1 DL RB Num (Including 0)"" value. This suggests that the PCell is not efficiently utilizing the available RBs, likely due to interference or resource contention. The PCell's Beam Scenario is set to DEFAULT, which results in a vertical beamwidth of 6 degrees, potentially causing weak coverage at the far end. The neighboring cells have high SS-RSRP and BRSRP values, indicating strong signal strength, which may lead to interference and reduced throughput. 
+
+\boxed{C8}",1,1,1,1.1,149,0
+C3,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a drop in throughput, and the average scheduled RBs are below 160 in certain measurements. 
+
+\boxed{C8}",0,0,1,0.1,55,0
+C5,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. 
+
+The data shows that the throughput drops below 600Mbps in certain road sections, and the average scheduled RBs are below 160, indicating reduced resource allocation. This is consistent with the observed throughput degradation. 
+
+\boxed{C8}",0,0,1,0.1,77,0
+C6,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The throughput drops below 600Mbps due to a reduced number of resource blocks (RBs) being scheduled, which directly impacts the data rate. The data shows a consistent decrease in throughput across multiple timestamps, indicating a persistent issue with RB scheduling. 
+
+\boxed{C8}",0,0,1,0.1,82,0
+C4,C8,\boxed{C8},0,0,1,0.1,7,0
+C5,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a drop in throughput, and the average scheduled RBs are below 160 in several measurements. The other causes are less likely based on the provided data and engineering parameters. 
+
+\boxed{C8}",0,0,1,0.1,70,0
+C8,C8,"The throughput drops below 600Mbps in certain road sections due to a decrease in the number of available resource blocks (RBs) scheduled for the PCell, which directly impacts the data rate. The average scheduled RBs are below 160, leading to reduced throughput. 
+
+\boxed{C8}",1,1,1,1.1,66,0
+C7,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. 
+
+The data shows a significant drop in throughput (e.g., 1104.05 Mbps at 7 km/h), which is consistent with a low number of scheduled RBs. The cell's Beam Scenario is set to DEFAULT, and the vertical beamwidth is 6 degrees, which may limit coverage and RB allocation. The low throughput is likely due to insufficient RBs being scheduled for the PCell, leading to reduced data transmission rates.
+
+\boxed{C8}",0,0,1,0.1,122,0
+C5,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows that the average scheduled RBs are consistently below 160, which directly impacts the user plane throughput. 
+
+\boxed{C8}",0,0,1,0.1,56,0
+C6,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a consistent drop in throughput, and the average scheduled RBs are below 160 in most measurements. 
+
+\boxed{C8}",0,0,1,0.1,56,0
+C3,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. This is supported by the observation that the throughput drops below 600Mbps in certain road sections, and the average scheduled RBs are consistently below 160. The other causes are less likely based on the provided data and engineering parameters. 
+
+\boxed{C8}",0,0,1,0.1,81,0
+C4,C8,"The throughput drops below 600Mbps in certain road sections due to a decrease in the number of available resource blocks (RBs) allocated to the PCell, which is indicated by the ""5G KPI PCell Layer1 DL RB Num (Including 0)"" value dropping below 160. This suggests a reduction in the number of RBs available for data transmission, directly affecting throughput. The PCell is likely experiencing a lower RB allocation due to interference or resource contention with neighboring cells. The neighboring cells have higher SS-RSRP and lower SS-SINR values, indicating potential interference or poor signal quality, which could be causing the RB allocation to be reduced.
+
+\boxed{C8}",0,0,1,0.1,146,0
+C4,C8,"The throughput drops below 600Mbps in certain road sections due to a reduction in the number of available resource blocks (RBs) scheduled for the PCell, which directly impacts the data rate. The average scheduled RBs are below 160, leading to lower throughput. 
+
+\boxed{C8}",0,0,1,0.1,66,0
+C5,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a consistent drop in throughput, and the average RB count is below 160 in multiple measurements. 
+
+\boxed{C8}",0,0,1,0.1,55,0
+C3,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. 
+
+The data shows a drop in throughput, and the average scheduled RBs are below 160, indicating insufficient resources for data transmission. This is consistent with the observed throughput drop in the drive-test data.
+
+\boxed{C8}",0,0,1,0.1,73,0
+C7,C8,\boxed{C8},0,0,1,0.1,7,0
+C3,C8,"The throughput drops below 600Mbps in certain road sections, likely due to reduced resource allocation. The serving cell's Beam Scenario is set to SCENARIO_3, which results in a vertical beamwidth of 12 degrees. This may cause signal degradation in certain directions. The average scheduled RBs are below 160, affecting throughput. 
+
+\boxed{C8}",0,0,1,0.1,80,0
+C5,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The throughput drops below 600Mbps due to insufficient resource blocks (RBs) being scheduled, which reduces the data rate. The data shows consistent low throughput values, indicating a resource allocation issue. The engineering parameters confirm that the average scheduled RBs are below 160, contributing to the throughput degradation.
+
+\boxed{C8}",0,0,1,0.1,94,0
+C3,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a drop in throughput, and the average scheduled RBs are below 160 in several measurements. 
+
+\boxed{C8}",0,0,1,0.1,55,0
+C7,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a drop in throughput, and the average scheduled RBs are consistently below 160, indicating insufficient resource allocation. 
+
+\boxed{C8}",0,0,1,0.1,58,0
+C3,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a consistent drop in throughput, and the average RB count is below 160 in several measurements. This indicates a resource allocation issue, likely due to interference or contention in the network. 
+
+\boxed{C8}",0,0,1,0.1,72,0
+C2,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a consistent drop in throughput, and the average RB count is below 160 in several measurements. The other causes are less likely based on the provided data and parameters. 
+
+\boxed{C8}",0,0,1,0.1,69,0
+C3,C8,\boxed{C8},0,0,1,0.1,7,0
+C7,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a consistent drop in throughput across multiple timestamps, which is directly related to the average number of RBs scheduled. The low throughput is likely due to insufficient RBs being allocated to the serving cell, leading to reduced data transmission rates. 
+
+\boxed{C8}",0,0,1,0.1,80,0
+C1,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a drop in throughput, particularly at certain timestamps, which is consistent with a reduced number of scheduled resource blocks (RBs). The throughput fluctuates and drops below 600Mbps, indicating a lower average RB allocation. 
+
+\boxed{C8}",0,0,1,0.1,79,0
+C8,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. 
+
+The data shows that the throughput drops below 600Mbps in certain road sections, and the average scheduled RBs are below 160 in these cases. This indicates a reduction in resource allocation, which directly impacts the throughput. 
+
+\boxed{C8}",1,1,1,1.1,80,0
+C3,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The throughput drops below 600Mbps due to insufficient resource blocks (RBs) being scheduled, leading to reduced data transmission capacity. The data shows consistent low throughput values, indicating a lack of RBs being allocated. The engineering parameters confirm that the cell is operating with a default beam scenario, which results in a vertical beamwidth of 6 degrees, potentially limiting coverage and RB allocation. 
+
+\boxed{C8}",0,0,1,0.1,110,0
+C5,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows that the average scheduled RBs are consistently below 160, which directly impacts the user plane throughput. 
+
+\boxed{C8}",0,0,1,0.1,56,0
+C7,C8,"The throughput drop is likely due to a reduction in the number of available resource blocks (RBs) on the PCell, as indicated by the ""5G KPI PCell Layer1 DL RB Num (Including 0)"" value dropping below 210.87. This suggests a potential resource allocation issue, possibly caused by interference or scheduling constraints. The neighboring cells' high SS-RSRP and low BRSRP values indicate poor signal quality, which could lead to interference or reduced throughput. The PCell's Beam Scenario is set to DEFAULT, which results in a vertical beamwidth of 6 degrees, potentially causing coverage issues in certain road sections. 
+
+\boxed{C8}",0,0,1,0.1,142,0
+C1,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a drop in throughput, and the average scheduled RBs are below 160 in several measurements. The other causes are less likely based on the provided data and engineering parameters. 
+
+\boxed{C8}",0,0,1,0.1,70,0
+C7,C8,"The throughput drops below 600Mbps in certain road sections, likely due to reduced resource allocation. The average scheduled RBs are below 160, affecting throughput. The neighboring cell's PCI and SS-RSRP indicate potential interference. 
+
+\boxed{C8}",0,0,1,0.1,58,0
+C2,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a drop in throughput, and the average scheduled RBs are consistently below 160, indicating insufficient resource allocation. 
+
+\boxed{C8}",0,0,1,0.1,58,0
+C3,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a consistent drop in throughput, and the average RB count is below 160 in several measurements. The other causes are less likely based on the provided data and engineering parameters. 
+
+\boxed{C8}",0,0,1,0.1,70,0
+C3,C8,"The throughput drops below 600Mbps in certain road sections due to a reduction in the number of available Resource Blocks (RBs) in the PCell Layer1 DL RB Num (Including 0) field. This indicates that the cell is not efficiently utilizing the available RBs, likely due to interference or poor signal quality. The PCell Neighbor Cell Top Set(Cell Level) Top 1 PCI and Top 2 PCI show high interference, suggesting overlapping coverage with neighboring cells. The most likely root cause is \boxed{C8}.",0,0,0,0.0,110,0
+C3,C8,"The throughput drops below 600Mbps in certain road sections due to a decrease in the number of available resource blocks (RBs) scheduled for the PCell, which is indicated by the ""5G KPI PCell Layer1 DL RB Num (Including 0)"" column. This suggests that the cell is not efficiently utilizing the available RBs, leading to lower throughput. The most likely root cause is \boxed{C8}.",0,0,0,0.0,90,0
+C8,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows that the average scheduled RBs are below 160 in several measurements, which directly impacts the user plane throughput. The other causes are less likely based on the provided data and engineering parameters. 
+
+\boxed{C8}",1,1,1,1.1,73,0
+C2,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a consistent drop in throughput across multiple timestamps, indicating a reduction in resource blocks (RBs) scheduled for the PCell. This is consistent with the engineering parameters showing the PCell using a Beam Scenario of SCENARIO_9, which has a vertical beamwidth of 25 degrees, potentially leading to reduced RBs due to beam alignment or interference. 
+
+\boxed{C8}",0,0,1,0.1,105,0
+C8,C8,\boxed{C8},1,1,1,1.1,7,0
+C4,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a consistent drop in throughput, and the average RB count is below 160 in multiple measurements. 
+
+\boxed{C8}",0,0,1,0.1,55,0
+C3,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a consistent drop in throughput across multiple timestamps, indicating a reduction in the number of resource blocks (RBs) scheduled for data transmission. This is consistent with the engineering parameters showing a stable serving cell with a default beam scenario, suggesting that the issue is not related to coverage or interference. The throughput drop is likely due to a reduced RB allocation, which directly impacts the data rate. 
+
+\boxed{C8}",0,0,1,0.1,110,0
+C2,C8,"The throughput drops below 600Mbps in certain road sections due to a reduction in the number of available resource blocks (RBs) allocated to the PCell, which is indicated by the ""5G KPI PCell Layer1 DL RB Num (Including 0)"" value dropping below 160. This suggests that the PCell is not being efficiently utilized, leading to lower throughput. The most likely root cause is \boxed{C8}.",0,0,0,0.0,94,0
+C4,C8,"The throughput drops below 600Mbps in certain road sections due to a reduction in the number of available resource blocks (RBs) scheduled for the PCell. The average scheduled RBs are below 160, which directly affects the throughput. 
+
+\boxed{C8}",0,0,1,0.1,60,0
+C7,C8,"The throughput drops below 600Mbps in certain road sections due to a reduction in the number of available resource blocks (RBs) on the PCell, which is indicated by the ""5G KPI PCell Layer1 DL RB Num (Including 0)"" column. This suggests that the PCell is not efficiently utilizing the available RBs, likely due to interference or resource contention. The PCell's Beam Scenario is set to SCENARIO_9, which results in a vertical beamwidth of 12 degrees, potentially causing coverage issues in certain areas. The neighboring cells' PCI values are similar to the PCell's PCI, leading to potential interference. 
+
+\boxed{C8}",0,0,1,0.1,143,0
+C7,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a drop in throughput, and the average scheduled RBs are below 160 in several measurements. 
+
+\boxed{C8}",0,0,1,0.1,55,0
+C1,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. 
+
+The data shows that the PCell Layer1 DL RB Num (Including 0) is below 160 in several measurements, indicating insufficient RBs are being scheduled. This directly impacts the user plane throughput, as RBs are the basic units of data transmission in 5G. 
+
+The beam scenario for the PCell is set to DEFAULT, which has a vertical beamwidth of 6 degrees, and the serving cell's downtilt angle is 6 degrees, which is within the default limit. The neighboring cells' PCI and SS-RSRP values are within normal ranges, and there is no significant interference or handover issues. 
+
+\boxed{C8}",0,0,1,0.1,161,0
+C1,C8,\boxed{C8},0,0,1,0.1,7,0
+C5,C8,\boxed{C8},0,0,1,0.1,7,0
+C8,C8,"The throughput drops below 600Mbps in certain road sections due to a reduction in the number of available resource blocks (RBs) scheduled for the PCell, which is indicated by the ""5G KPI PCell Layer1 DL RB Num (Including 0)"" value dropping below 210. This suggests that the PCell is not being scheduled enough RBs, leading to lower throughput. The most likely root cause is \boxed{C8}.",1,0,0,0.0,96,0
+C2,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a drop in throughput, and the average scheduled RBs are below 160 in several measurements. The other causes are less likely based on the provided data and engineering parameters. 
+
+\boxed{C8}",0,0,1,0.1,70,0
+C5,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. 
+
+The data shows that the throughput drops significantly at certain timestamps, and the average scheduled RBs are consistently below 160, indicating a reduction in resource allocation. This is the most plausible explanation for the observed throughput degradation.
+
+\boxed{C8}",0,0,1,0.1,76,0
+C8,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. 
+
+The data shows a drop in throughput, and the average scheduled RBs are consistently below 160, indicating insufficient resource allocation. This is likely due to the cell's beam scenario and vertical beamwidth settings, which may be causing reduced RBs. 
+
+\boxed{C8}",1,1,1,1.1,83,0
+C5,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a drop in throughput, and the average scheduled RBs are below 160 in several measurements. The other causes are less likely based on the provided data and engineering parameters. 
+
+\boxed{C8}",0,0,1,0.1,70,0
+C2,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. 
+
+The data shows that the PCell Layer1 DL RB Num (Including 0) is below 160 in several measurements, indicating insufficient resource allocation. This directly impacts the user plane throughput, as fewer RBs mean less data transmission capacity. 
+
+The other causes, such as C1–C7, are less likely due to the consistent low throughput and the absence of interference or coverage issues in the data. 
+
+\boxed{C8}",0,0,1,0.1,116,0
+C2,C8,"The throughput drops below 600Mbps in certain road sections due to a reduction in the number of available Resource Blocks (RBs) scheduled for the PCell, which is indicated by the ""5G KPI PCell Layer1 DL RB Num (Including 0)"" value dropping below 211. This suggests a decrease in RB allocation, likely caused by interference or resource contention. The neighboring cells have high SS-RSRP and BRSRP values, indicating strong signal strength, which may lead to interference or resource contention. The most likely root cause is \boxed{C8}.",0,0,0,0.0,122,0
+C6,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows that the average scheduled RBs are consistently below 160, which directly impacts the user plane throughput. The other causes are less likely based on the provided data and engineering parameters. 
+
+\boxed{C8}",0,0,1,0.1,71,0
+C7,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a drop in throughput, and the average scheduled RBs are below 160 in several measurements. This indicates a reduction in resource allocation, leading to lower throughput. 
+
+\boxed{C8}",0,0,1,0.1,68,0
+C5,C8,\boxed{C8},0,0,1,0.1,7,0
+C5,C8,"The throughput drops below 600Mbps in certain road sections due to a reduction in the number of available resource blocks (RBs) scheduled for the PCell, which is indicated by the ""5G KPI PCell Layer1 DL RB Num (Including 0)"" value dropping below 210. This suggests that the PCell is not being scheduled enough RBs, leading to lower throughput. 
+
+\boxed{C8}",0,0,1,0.1,91,0
+C1,C8,\boxed{C8},0,0,1,0.1,7,0
+C6,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. 
+
+The data shows a drop in throughput (e.g., 293.89 Mbps at 15:04:22, then 620.64 Mbps at 15:04:30), which is below the expected 160 RBs per second. This indicates insufficient RBs are being scheduled, leading to lower throughput. 
+
+The beam scenario is set to DEFAULT, which has a vertical beamwidth of 6 degrees, and the serving cell's PCI is 185, which is not overlapping with neighboring cells. 
+
+\boxed{C8}",0,0,1,0.1,150,0
+C6,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. 
+
+The data shows that the PCell Layer1 DL RB Num (Including 0) is below 160 in several measurements, indicating insufficient resource allocation. This directly impacts the user plane throughput, as fewer RBs mean lower data transmission capacity. 
+
+The other causes, such as C1–C7, are less likely due to the consistent low throughput and the lack of interference or coverage issues in the data. 
+
+\boxed{C8}",0,0,1,0.1,116,0
+C7,C8,"The throughput drops below 600Mbps in certain road sections due to a reduction in the number of available Resource Blocks (RBs) scheduled for the user plane. This is indicated by the ""5G KPI PCell Layer1 DL RB Num (Including 0)"" column, which shows values below 211.38 in some measurements. The most likely root cause is \boxed{C8}.",0,0,0,0.0,86,0
+C5,C8,"The throughput drops below 600Mbps in certain road sections due to a decrease in the number of available resource blocks (RBs) at the PCell, which is indicated by the ""5G KPI PCell Layer1 DL RB Num (Including 0)"" value dropping below 210. This suggests that the PCell is not efficiently utilizing the available RBs, leading to lower throughput. The most likely root cause is \boxed{C8}.",0,0,0,0.0,96,0
+C3,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. 
+
+The data shows that the PCell Layer1 DL RB Num (Including 0) is consistently below 160, indicating insufficient resource allocation. This leads to reduced throughput, especially during periods of high traffic or when the network is under load. The consistent drop in throughput across multiple timestamps supports this cause.
+
+\boxed{C8}",0,0,1,0.1,93,0
+C6,C8,\boxed{C8},0,0,1,0.1,7,0
+C7,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a drop in throughput, and the average scheduled RBs are below 160 in several measurements. The other causes are less likely based on the provided data and engineering parameters. 
+
+\boxed{C8}",0,0,1,0.1,70,0
+C7,C8,"The throughput drops below 600Mbps in certain road sections due to a reduction in the number of available resource blocks (RBs) on the PCell, which is indicated by the ""5G KPI PCell Layer1 DL RB Num (Including 0)"" value. This suggests that the PCell is not efficiently utilizing the available RBs, likely due to interference or resource contention. The neighboring cells have high SS-RSRP and BRSRP values, indicating strong signal strength, which may lead to interference. The most likely root cause is \boxed{C8}.",0,0,0,0.0,119,0
+C8,C8,"The throughput drops below 600Mbps in certain road sections due to a reduction in the number of available resource blocks (RBs) on the PCell, which is indicated by the ""5G KPI PCell Layer1 DL RB Num (Including 0)"" value. This suggests that the PCell is not efficiently utilizing the available RBs, likely due to interference or resource contention. The PCell's beam scenario is set to DEFAULT, which results in a vertical beamwidth of 6 degrees, potentially causing weak coverage at the far end. The neighboring cells' PCI values are similar to the PCell's, leading to potential interference. 
+
+\boxed{C8}",1,1,1,1.1,139,0
+C4,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a drop in throughput, and the average RB count is below 160 in several measurements. The other causes are less likely based on the provided data and engineering parameters. 
+
+\boxed{C8}",0,0,1,0.1,69,0
+C7,C8,"The throughput drops below 600Mbps in certain road sections due to a reduction in the number of available resource blocks (RBs) scheduled for the PCell, which is indicated by the ""5G KPI PCell Layer1 DL RB Num (Including 0)"" value dropping below 210. This suggests that the PCell is not being scheduled enough RBs, leading to lower throughput. 
+
+\boxed{C8}",0,0,1,0.1,91,0
+C4,C8,"The most likely root cause is C8: Average scheduled RBs are below 160, affecting throughput. The data shows a consistent drop in throughput, and the average RB count is below 160 in several measurements. 
+
+\boxed{C8}",0,0,1,0.1,55,0

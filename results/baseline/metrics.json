@@ -1,0 +1,11 @@
+{
+    "num_samples": 240,
+    "diagnostic_accuracy": 0.11666666666666667,
+    "strict_accuracy": 0.08333333333333333,
+    "format_accuracy": 0.75,
+    "mean_reward": 0.15833333333333335,
+    "mean_completion_length": 81.36666666666666,
+    "truncation_rate": 0.0,
+    "elapsed_seconds": 248.34071548102656,
+    "samples_per_second": 0.9664142246474932
+}

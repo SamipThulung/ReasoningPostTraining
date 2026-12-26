@@ -2,6 +2,25 @@ import sys
 from pathlib import Path
 from datasets import load_from_disk
 from configs.config import SYSTEM_PROMPT
+from sklearn.model_selection import train_test_split
+
+
+def split_data(
+    train_df,
+    val_size=0.1,
+    seed=42):
+
+    train_split, val_split = train_test_split(
+        train_df,
+        test_size=val_size,
+        random_state=seed,
+        stratify=train_df["answer"]
+    )
+
+    train_split = train_split.reset_index(drop=True)
+    val_split = val_split.reset_index(drop=True)
+
+    return train_split, val_split
 
 def load_data(path):
     dataset = load_from_disk(path)
@@ -46,7 +65,7 @@ def tokenize_batch(prompts, tokenizer, add_generation_prompt=True):
         padding=True,
         add_generation_prompt=add_generation_prompt,
         enable_thinking=False,
-        return_tensors="np",
+        return_tensors="pt",
         return_dict=True
     )
     return tokens
