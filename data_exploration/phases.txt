@@ -1,0 +1,101 @@
+Phase 1 — Data and model fundamentals
+load_data()	Load the locally stored TeleLogs dataset.
+split_data()	Create training and validation splits while preserving the official test set.
+format_prompt()	Convert a question into the model's chat format.
+load_model()	Initialize the tokenizer and pretrained model.
+tokenize_batch()	Convert text into input IDs and attention masks.
+model_generate()	Generate completions from prompts.
+decode_response()	Convert generated token IDs into text.
+
+
+Phase 2 — Reward functions and evaluation
+Files: reward.py, evaluate.py
+Function	Responsibility
+extract_answer()	Extract C1–C8 from the generated response.
+format_checker()	Verify the required answer format.
+correctness_reward()	Compare the prediction with the ground truth.
+reward_fn()	Combine the individual reward components.
+evaluate()	Calculate accuracy and format compliance.
+
+Phase 3 — Supervised Fine-Tuning
+Files: losses.py, train_sft.py
+Function	Responsibility
+prepare_sft_sample()	Construct prompt and target completion.
+collate_fn()	Pad samples into batches.
+create_completion_mask()	Exclude prompt and padding tokens from the loss.
+sft_loss_fn()	Calculate next-token cross-entropy loss.
+train_sft()	Forward pass, backward pass and optimizer step.
+save_checkpoint()	Save the trained model or LoRA adapter.
+
+Phase 4 — GRPO
+Files: generation.py, losses.py, train_grpo.py
+
+This is one of the most important phases for your post-training interview preparation.
+Function	Responsibility
+generate_group()	Generate G completions for each prompt.
+compute_rewards()	Calculate the reward for every completion.
+compute_advantages()	Normalize rewards within each group.
+compute_log_probs()	Calculate token-level log probabilities.
+compute_probability_ratio()	Compare current and rollout policy probabilities.
+compute_kl()	Estimate divergence from the reference policy.
+grpo_loss_fn()	Calculate the clipped policy optimization objective.
+train_grpo()	Execute the reinforcement learning loop.
+
+Phase 5 — SAPO
+Files: losses.py, train_sapo.py
+
+We do not need to build an entirely new reinforcement learning pipeline.
+Component	GRPO	SAPO
+Dataset	Reuse	Reuse
+Model loading	Reuse	Reuse
+Rollout generation	Reuse	Reuse
+Reward function	Reuse	Reuse
+Group advantages	Reuse	Reuse
+Token log probabilities	Reuse	Reuse
+Policy objective	Hard clipping	Soft adaptive gating
+Training loop	Mostly shared	Mostly shared
+
+Phase 6 — Diagnostic tools and environment
+Files: tools.py, environment.py
+
+This is where we transition from single-turn reasoning to an actual agent.
+
+Initially, we only need four diagnostic tools and one final-answer action.
+Function	Responsibility
+get_drive_test_data()	Retrieve network measurements.
+get_cell_config(pci)	Retrieve engineering parameters for a cell.
+get_neighbor_cells()	Retrieve neighboring cell measurements.
+calculate_distance()	Calculate UE-to-cell geographical distance.
+submit_diagnosis()	Submit the final root cause and terminate the episode.
+
+Phase 7 — Multi-turn SFT
+Single-turn SFT trains the model to produce an answer. Multi-turn SFT trains it to interact with an environment.
+
+An example training trajectory would look like:
+
+Phase 8 — Multi-turn reinforcement learning
+File: train_agent.py
+
+The main difference from single-turn GRPO is the rollout process.
+
+Instead of generating one completion, we generate an entire interaction trajectory.
+Function	Responsibility
+rollout_trajectory()	Repeatedly generate actions and execute tools.
+trajectory_reward()	Evaluate the final diagnosis and interaction.
+generate_trajectory_group()	Generate multiple independent trajectories for the same incident.
+compute_trajectory_log_probs()	Calculate probabilities of assistant-generated tokens across turns.
+train_agent()	Optimize the policy using trajectory rewards.
+
+Phase 9 — Final evaluation
+We need only enough evaluation to demonstrate whether post-training improved the model.
+Metric	Purpose
+Accuracy / Pass@1	Correct root cause prediction.
+Format compliance	Valid response format.
+Mean reward	Reinforcement learning performance.
+Reward standard deviation	Diversity of rollout outcomes.
+KL divergence	Policy drift.
+Gradient norm	Training stability.
+Tool-call validity	Correct tool invocation.
+Task completion rate	Successful agent diagnosis.
+Training time	Computational efficiency.
+Peak GPU memory	Hardware requirements.
