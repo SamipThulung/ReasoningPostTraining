@@ -1,4 +1,5 @@
 import re
+import torch
 
 def format_checker(response):
     pattern = r"\\boxed\{C[1-8]\}"
@@ -33,4 +34,27 @@ def reward_fn(response, ground_truth, format_weight=0.1):
     reward = correctness_reward + format_weight * format_reward
 
     return reward
-    
+
+
+
+def compute_advantages(rewards, eps=1e-8):
+    '''
+    Rewards = (Batch, Rewards)
+    For example:
+    rewards = [
+        [0, 1.1, 0, 1],
+        [1, 0, 0, 0]],
+        [1.1, 0, 0, 1],
+    ]
+    '''
+    mean = rewards.mean(dim=-1, keepdim=True)
+
+    std = rewards.std(
+        dim=-1,
+        keepdim=True,
+        unbiased=False
+    )
+
+    advantages = (rewards - mean) / (std + eps)
+
+    return advantages
